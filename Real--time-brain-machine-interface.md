@@ -38,7 +38,7 @@ PyCNBI depends on following packages:
   - scipy
   - numpy
   - PyQt5
-  - scikit-learn (for speed, 0.17.1 recommended. 0.19.1 has 12% slower RandomForest predict_proba() call)
+  - scikit-learn
   - pylsl
   - mne 0.14 or later
   - matplotlib 2.1.0 or later
