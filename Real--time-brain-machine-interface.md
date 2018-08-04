@@ -59,7 +59,7 @@ OpenVibe supports a wide range of acquisition servers and all acquisition system
 
 Clone the repository:
 ```
-git clone https://c4science.ch/source/pycnbi.git
+git clone https://github.com/dbdq/pycnbi.git
 ```
 
 Run setup script:
@@ -75,13 +75,13 @@ The default timer resolution in some Windows versions is 16 ms, which can limit 
 ## Hardware triggering without legacy parallel port
 We have also developed an Arduino-based triggering system as we wanted to send triggers to a parallel port using standard USB ports. We achieved sub-millisecond extra latency compared to physical parallel port (150 +- 25 us). Experimental results using oscilloscope can be found in "doc" folder. The package can be downloaded by:
 ```
-git clone https://c4science.ch/diffusion/1301/arduino-trigger.git
+git clone https://github.com/dbdq/arduino-trigger.git
 ```
 
 ## For g.USBamp users
 The following customized acquisition server is needed instead of default LSL app to receive the trigger channel as part of signal streaming channels:
 ```
-git clone https://c4science.ch/diffusion/1300/gUSBamp_pycnbi.git
+git clone https://github.com/dbdq/gUSBamp_pycnbi.git
 ```
 because the default gUSBamp LSL server do not stream event channel as part of the signal stream but as a separate server. The customized version supports simultaneous signal+event channel streaming. 
 
