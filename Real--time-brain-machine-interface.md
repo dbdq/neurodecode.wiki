@@ -12,7 +12,7 @@ The base module for acquiring signals used by other modules such as Decoder, Str
 Visualize signals in real time with spectral filtering, common average filtering options and real-time FFT.
 
 ### StreamRecorder
-Record signals into fif format, a standard format also mainly used in [http://martinos.org/mne/dev/index.html](MNE EEG analysis library).
+Record signals into fif format, a standard format mainly used in [MNE EEG analysis library](http://martinos.org/mne/dev/index.html).
 
 ### StreamPlayer
 Replay the recorded signals in real time as if it was transmitted from a real acquisition server.
@@ -48,11 +48,10 @@ PyCNBI depends on following packages:
   - future
   - configparser
 
-You can install these packages using pip.  For the usage of pip, have a look here:
-https://packaging.python.org/installing/#use-pip-for-installing
+You can install these packages using pip.  For the usage of pip, have a look [here](https://packaging.python.org/installing/#use-pip-for-installing).
 
 Optional but strongly recommended:
-  - [[ http://openvibe.inria.fr/downloads | OpenVibe ]]
+  - [OpenVibe](http://openvibe.inria.fr/downloads)
 
 OpenVibe supports a wide range of acquisition servers and all acquisition systems supported by OpenVibe are supported by PyCNBI through LSL. Make sure you tick the checkbox "LSL_EnableLSLOutput" in Preferences when you run acquisition server. This will stream the data through the LSL network from which PyCNBI receives data. 
 
@@ -71,7 +70,7 @@ Add "scripts" directory to PATH environment variable for convenient access to co
 
 ## For Windows users, increase timer resolution
 The default timer resolution in some Windows versions is 16 ms, which can limit the precision of timings. It is strongly recommended to run this tool and set the resolution to 1 ms or lower.
-https://vvvv.org/contribution/windows-system-timer-tool
+[https://vvvv.org/contribution/windows-system-timer-tool](https://vvvv.org/contribution/windows-system-timer-tool)
 
 ## Hardware triggering without legacy parallel port
 We have also developed an Arduino-based triggering system as we wanted to send triggers to a parallel port using standard USB ports. We achieved sub-millisecond extra latency compared to physical parallel port (150 +- 25 us). Experimental results using oscilloscope can be found in "doc" folder. The package can be downloaded by:
@@ -102,4 +101,4 @@ There are still plenty of possibilities to optimize the speed in many parts of t
 
 
 # Copyright and license
-The codes are released under [[ https://www.gnu.org/licenses/gpl-3.0.en.html | GNU General Public License ]].
+The codes are released under [GNU General Public License][(https://www.gnu.org/licenses/gpl-3.0.en.html).
