@@ -101,4 +101,4 @@ There are still plenty of possibilities to optimize the speed in many parts of t
 
 
 # Copyright and license
-The codes are released under [GNU General Public License][(https://www.gnu.org/licenses/gpl-3.0.en.html).
+The codes are released under [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
